@@ -4,7 +4,7 @@ To Get more Insights, Request a Free Sample @ https://www.metricwaveinsights.com
 
 Market Value and Overview
 
-The global virtual events market demonstrates exceptional growth potential with varying estimates from leading research firms. Grand View Research values the market at USD 98.07 billion in 2024, projecting it to reach USD 297.16 billion by 2030 with a CAGR of 20.0%. Meanwhile, IMARC Group estimates the 2024 market value at USD 204.8 billion, forecasting growth to USD 957.1 billion by 2033 at a CAGR of 18.7%. The COVID-19 pandemic accelerated widespread adoption as organizations sought alternatives to in-person gatherings, leading to sustained demand for scalable event solutions.
+The global virtual events market demonstrates exceptional growth potential with varying estimates from leading research firms. Research values the market at USD 98.07 billion in 2024, projecting it to reach USD 297.16 billion by 2030 with a CAGR of 20.0%. Meanwhile,  Group estimates the 2024 market value at USD 204.8 billion, forecasting growth to USD 957.1 billion by 2033 at a CAGR of 18.7%. The COVID-19 pandemic accelerated widespread adoption as organizations sought alternatives to in-person gatherings, leading to sustained demand for scalable event solutions.
 
 Market Scope
 
